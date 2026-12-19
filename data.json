@@ -30,7 +30,7 @@
   },
   "about": {
     "name": "Colin Clark",
-    "title": "Cybersecurity GRC & Computer Science",
+    "title": "Cybersecurity GRC & Technology Policy",
     "email": "clarkaau@bc.edu",
     "linkedin": "https://www.linkedin.com/in/colin-clark-lgw/",
     "bio": "I’m a Boston College computer science student graduating in May 2027. At the Medical University of South Carolina, I worked on vendor and internal technology risk assessments. At Janos LLC, I research cybersecurity and AI policy, including EU AI Act compliance. I previously built data and AI prototypes at Allegis Group and teach Python and Java as a computer science TA at Boston College."
@@ -78,29 +78,40 @@
       {
         "title": "The Algebra of Happiness",
         "author": "Scott Galloway",
-        "category": "Personal Development"
+        "category": "Personal Development",
+        "image": "images/imgs_books/TheAlgebraOfHappiness.jpg"
       },
       {
         "title": "American Kingpin",
         "author": "Nick Bilton",
-        "category": "Cybersecurity"
+        "category": "Cybersecurity",
+        "image": "images/imgs_books/AmericanKingpin.jpeg"
       }
     ],
     "favorites": [
       {
         "title": "Sandworm",
         "author": "Andy Greenberg",
-        "category": "Cybersecurity"
+        "category": "Cybersecurity",
+        "image": "images/imgs_books/Sandworm.jpeg"
       },
       {
         "title": "Atomic Habits",
         "author": "James Clear",
-        "category": "Personal Development"
+        "category": "Personal Development",
+        "image": "images/imgs_books/AtomicHabits.jpeg"
       },
       {
         "title": "Outliers",
         "author": "Malcolm Gladwell",
-        "category": "Insight"
+        "category": "Insight",
+        "image": "images/imgs_books/Outliers.jpeg"
+      },
+      {
+        "title": "The Cuckoo's Egg",
+        "author": "Clifford Stoll",
+        "category": "Cybersecurity",
+        "image": "images/imgs_books/TheCuckoo'sEgg.jpeg"
       }
     ]
   },
@@ -144,12 +155,12 @@
   ],
   "highlights": [
     {
-      "title": "Boston College",
-      "detail": "B.A. in Computer Science · Expected May 2027"
-    },
-    {
       "title": "CompTIA",
       "detail": "Security+ and A+"
+    },
+    {
+      "title": "Boston College",
+      "detail": "B.A. in Computer Science · Expected May 2027"
     },
     {
       "title": "U.S. Cyber Challenge",

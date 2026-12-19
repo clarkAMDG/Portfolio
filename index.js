@@ -39,38 +39,60 @@ function renderProjectItem(project) {
   return `
     <a class="project-item" href="index.html?project=${project.id}">
       <h3>${project.title}</h3>
-      <p class="details-text">View project</p>
-      <p class="project-desc">${project.shortDescription}</p>
+      <p class="details-text">${project.shortDescription}</p>
+      <span class="project-link-label">Details <span aria-hidden="true">→</span></span>
     </a>`;
 }
 
-function renderHome({ about, projects, highlights }) {
+function renderHome({ about, experience, projects, highlights }) {
   return `
     <section class="about" id="about">
       <div class="bio">
-        <div class="top-row">
+        <div class="hero-copy">
           <div class="bio-header">
             <h1>${about.name}</h1>
             <h2>${about.title}</h2>
           </div>
           <div class="contact-info">
-            <p><a href="mailto:${about.email}">${about.email}</a> <i class="fas fa-envelope" aria-hidden="true"></i></p>
-            <p><a href="${about.linkedin}">LinkedIn</a> <i class="fab fa-linkedin" aria-hidden="true"></i></p>
+            <a class="contact-link" href="mailto:${about.email}"><i class="fas fa-envelope" aria-hidden="true"></i> Get in touch</a>
+            <a class="contact-link" href="${about.linkedin}" target="_blank" rel="noreferrer"><i class="fab fa-linkedin" aria-hidden="true"></i> LinkedIn</a>
           </div>
         </div>
-        <div class="bio-details"><p>${about.bio}</p></div>
+      </div>
+      <aside class="hero-spotlight" aria-label="Featured publication">
+        <p class="spotlight-meta">U.S. Cybersecurity Magazine <span>·</span> Summer 2026</p>
+        <h2>Medical devices on the cyber frontline</h2>
+        <a class="spotlight-link" href="index.html?page=publications">Publication details <span aria-hidden="true">↗</span></a>
+      </aside>
+    </section>
+    <section class="home-section" id="experience-preview">
+      <div class="section-heading">
+        <h2>Experience</h2>
+        <a class="text-link" href="index.html?page=experience">Full experience <span aria-hidden="true">→</span></a>
+      </div>
+      <div class="experience-preview">
+        ${experience.slice(0, 3).map((job) => `
+          <article class="experience-preview-card">
+            <p class="experience-date">${job.dates}</p>
+            <h3>${job.organization}</h3>
+            <p class="experience-title">${job.title}</p>
+            <p>${job.details[0]}</p>
+          </article>`).join("")}
       </div>
     </section>
-    <div class="projects-news-container">
-      <section class="projects-box">
-        <h2>Featured Projects</h2>
-        <div class="projects-grid">${projects.slice(0, 3).map(renderProjectItem).join("")}</div>
-      </section>
-      <section class="news-box" id="news">
-        <h2>Education & Credentials</h2>
-        ${renderList(highlights)}
-      </section>
-    </div>`;
+    <section class="home-section" id="projects-preview">
+      <div class="section-heading">
+        <div><p class="eyebrow">Selected work</p><h2>Projects</h2></div>
+        <a class="text-link" href="index.html?page=projects">All projects <span aria-hidden="true">→</span></a>
+      </div>
+      <div class="projects-grid">${projects.slice(0, 3).map(renderProjectItem).join("")}</div>
+    </section>
+    <section class="credentials-section" id="news">
+      <div class="section-heading">
+        <h2>Education &amp; credentials</h2>
+      </div>
+      <div class="credentials-grid">${renderList(highlights)}</div>
+    </section>`;
 }
 
 function renderSection(title, cards) {
@@ -118,10 +140,14 @@ function renderProject(project) {
 }
 
 function renderReadingList({ recent, favorites }) {
-  const renderBooks = (books) => books.map(({ title, author, category }) => `
-    <article class="services__card">
-      <h2>${title}</h2>
-      <p>${author}<br />${category}</p>
+  const renderBooks = (books) => books.map(({ title, author, category, image }) => `
+    <article class="book-card">
+      <img class="book-cover" src="${image}" alt="Cover of ${title}" loading="lazy" />
+      <div>
+        <h2>${title}</h2>
+        <p>${author}</p>
+        <span class="book-category">${category}</span>
+      </div>
     </article>`).join("");
   return renderSection("Recent Reads", renderBooks(recent))
     + renderSection("Favorites", renderBooks(favorites));

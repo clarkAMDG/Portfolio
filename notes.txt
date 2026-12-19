@@ -1,0 +1,32 @@
+Changes to make: 
+- Home Page 
+    - animations tighter to text 
+    - CompTIA > BC
+    - Work Experience > Projects
+- Color scheme improvement::
+    - 0B132B 
+    - 1C2451
+    - 3A5O6B
+    - 5BC0DE
+    - F4D6BO
+    - D99706
+- Reading List
+    - restructure, top 3; 6 favorites; 1 actively 
+- Projects
+    - drop password manager 
+    - include network HWs + my own spice 
+    - Gallaugher stuff incoming 
+#======================================
+- Kill the obvious AI stuff, SHOW DONT TELL
+    - The tag lines at the tops and stuff 
+- I want more of that sharper orange included 
+- Change thje eyebrows such as: selected work and place it over "Projects at the intersection of security and technology." I do not need the long vsiual words. Show and don't tell. 
+- Include a gradient of the background using a mix of the deep blue and splotches or bright orange. I want there to be some personality involved, not just a basic site
+#======================================
+- Make a carousal for the opening blurb
+- Has to be continuity for header coloring, sizes, and fonts. Some are white, bright orange, and dull orange
+- Restructure a little so education is on top and then experience and projects are both down the sides like this diagram (at least loosely follwoing the idea):
+        Education -------(full  span)
+    ---Experience ----| --- Projects (half span each)--
+
+- 
