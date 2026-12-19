@@ -32,6 +32,7 @@
     "name": "Colin Clark",
     "title": "Cybersecurity GRC & Technology Policy",
     "email": "clarkaau@bc.edu",
+    "github": "https://github.com/clarkAMDG",
     "linkedin": "https://www.linkedin.com/in/colin-clark-lgw/",
     "bio": "I’m a Boston College computer science student graduating in May 2027. At the Medical University of South Carolina, I worked on vendor and internal technology risk assessments. At Janos LLC, I research cybersecurity and AI policy, including EU AI Act compliance. I previously built data and AI prototypes at Allegis Group and teach Python and Java as a computer science TA at Boston College."
   },
@@ -112,6 +113,18 @@
         "author": "Clifford Stoll",
         "category": "Cybersecurity",
         "image": "images/imgs_books/TheCuckoo'sEgg.jpeg"
+      },
+      {
+        "title": "Red Rising",
+        "author": "Pierce Brown",
+        "category": "Science Fiction",
+        "image": "images/imgs_books/RedRising.jpg"
+      },
+      {
+        "title": "Crime and Punishment",
+        "author": "Fyodor Dostoevsky",
+        "category": "Classic",
+        "image": "images/imgs_books/CrimeAndPunishment.jpg"
       }
     ]
   },
@@ -179,13 +192,14 @@
   ],
   "publications": [
     {
-      "title": "The Weaponization of Healthcare Technology: Medical Devices on the Cyber Frontline",
-      "detail": "D. Janosek, D. Razianno, and C. Clark · U.S. Cybersecurity Magazine · Summer 2026"
+      "title": "Can the EU AI Act Realistically Keep Up?",
+      "detail": "Colin Clark · U.S. Cybersecurity Magazine · Fall 2026",
+      "link": "https://www.uscybersecurity.net/csmag/can-the-eu-ai-act-realistically-keep-up/"
     },
     {
-      "title": "Analysis of EU AI Act Compliance Requirements",
-      "detail": "C. Clark · U.S. Cybersecurity Magazine · Fall 2026",
-      "note": "Topic as listed on the CV."
+      "title": "The Weaponization of Healthcare Technology: Medical Devices on the Cyber Frontline",
+      "spotlightTitle": "Medical devices on the cyber frontline",
+      "detail": "D. Janosek, D. Razianno, and C. Clark · U.S. Cybersecurity Magazine · Summer 2026"
     }
   ]
 }
